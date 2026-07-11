@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Manager</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+<div class="header">
+<h1>🎂 Birthday Reminder</h1>
+<p style="color:greenyellow;">Never Forget your Family and Friends Birthday</p>
+</div>
+
+<div class="topbar">
+<input id="search" placeholder="Search name...">
+<button onclick="openModal()">+ Add Birthday</button>
+<button onclick="toggleTheme()">🌙 Theme</button>
+</div>
+
+<div class="grid">
+<div class="stat">Total: <span id="total">0</span></div>
+<div class="stat">Today: <span id="todayCount">0</span></div>
+<div class="stat">Upcoming: <span id="upcoming">0</span></div>
+</div>
+
+<div id="list" class="list"></div>
+</div>
+
+<div class="modal" id="modal">
+<div class="modal-box">
+<h2>Add Birthday</h2>
+
+<input id="personName" placeholder="Name">
+
+<input type="date" id="birthDate">
+
+<input
+type="number"
+id="birthYear"
+placeholder="Birth Year (Optional)"
+>
+
+<button onclick="saveBirthday()">Save</button>
+<button onclick="closeModal()">Close</button>
+
+</div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
+
+
+
+
